@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "alpha",
+    "name": "Alpha Developments",
+    "primaryColor": "#0f766e",
+    "approval": { "requireCommentOnApprove": false, "requireCommentOnReject": true },
+    "projects": ["Cedar Heights"],
+    "users": [
+      { "email": "designer@alpha.test", "name": "Alpha Designer", "role": "designer", "department": "Design" },
+      { "email": "reviewer@alpha.test", "name": "Alpha Reviewer", "role": "reviewer", "department": "Management" },
+      { "email": "marketing@alpha.test", "name": "Alpha Marketing", "role": "marketing", "department": "Marketing" },
+      { "email": "sales@alpha.test", "name": "Alpha Sales", "role": "sales", "department": "Sales" }
+    ]
+  },
+  {
+    "slug": "beta",
+    "name": "Beta Estates",
+    "primaryColor": "#9333ea",
+    "approval": { "requireCommentOnApprove": true, "requireCommentOnReject": true },
+    "projects": ["Maple Court"],
+    "users": [
+      { "email": "designer@beta.test", "name": "Beta Designer", "role": "designer", "department": "Design" },
+      { "email": "reviewer@beta.test", "name": "Beta Reviewer", "role": "reviewer", "department": "Management" }
+    ]
+  }
+]

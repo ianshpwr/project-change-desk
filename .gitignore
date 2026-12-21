@@ -1,0 +1,12 @@
+node_modules
+.env
+data/
+client/dist
+*.sqlite
+.playwright-mcp/
+FUTE_Developer_Practical_Test.pdf
+.DS_Store
+PRODUCT.md
+DESIGN.md
+DESIGN_AUDIT.md
+docs/
